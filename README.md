@@ -1,1 +1,1 @@
-# proyecto-calculo-nota
+#El ejercicio realizado consiste en el desarrollo de un programa que permite registrar y evaluar las calificaciones de un estudiante. El sistema solicita al usuario ingresar cuatro notas principales, con las cuales se calcula automáticamente el promedio general del estudiante proyecto-calculo-nota
